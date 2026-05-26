@@ -1,0 +1,391 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Premium Products</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        LUXE<span>SHOP</span>
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="/">Home</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/cart/">Cart</a></li>
+        <li><a href="/add-product/">Add Product</a></li>
+
+    </ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="products-hero">
+
+    <div class="products-overlay">
+
+        <h1>Premium Collection</h1>
+
+        <p>
+            Explore fashion, electronics, accessories,
+            gadgets and luxury lifestyle products.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FILTERS -->
+
+<section class="filter-section">
+
+    <button>All</button>
+    <button>Fashion</button>
+    <button>Electronics</button>
+    <button>Accessories</button>
+    <button>Trending</button>
+    <button>Luxury</button>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products-section">
+
+    <div class="section-title">
+
+        <h1>Trending Products</h1>
+
+        <p>Most selling premium products</p>
+
+    </div>
+
+    <div class="products-grid">
+
+        <!-- CARD 1 -->
+
+        <div class="product-card">
+
+            <div class="sale-badge">
+                SALE
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000">
+
+            <div class="product-info">
+
+                <h2>Nike Sneakers</h2>
+
+                <div class="rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+
+                </div>
+
+                <p>₹5,999</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="product-card">
+
+            <div class="sale-badge">
+                NEW
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000">
+
+            <div class="product-info">
+
+                <h2>iPhone 15</h2>
+
+                <div class="rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <p>₹89,999</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="product-card">
+
+            <div class="sale-badge">
+                HOT
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000">
+
+            <div class="product-info">
+
+                <h2>Headphones</h2>
+
+                <div class="rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <p>₹3,499</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 4 -->
+
+        <div class="product-card">
+
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1000">
+
+            <div class="product-info">
+
+                <h2>Premium T-Shirt</h2>
+
+                <div class="rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <p>₹1,499</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 5 -->
+
+        <div class="product-card">
+
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1000">
+
+            <div class="product-info">
+
+                <h2>Smart Watch</h2>
+
+                <div class="rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <p>₹7,999</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 6 -->
+
+        <div class="product-card">
+
+            <img src="https://images.unsplash.com/photo-1585386959984-a41552231658?q=80&w=1000">
+
+            <div class="product-info">
+
+                <h2>Gaming Chair</h2>
+
+                <div class="rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <p>₹12,999</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 7 -->
+
+        <div class="product-card">
+
+            <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1000">
+
+            <div class="product-info">
+
+                <h2>Running Shoes</h2>
+
+                <div class="rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <p>₹4,299</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 8 -->
+
+        <div class="product-card">
+
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=1000">
+
+            <div class="product-info">
+
+                <h2>Apple Watch</h2>
+
+                <div class="rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <p>₹29,999</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BANNER -->
+
+<section class="offer-banner">
+
+    <div class="offer-content">
+
+        <h1>MEGA SALE 70% OFF</h1>
+
+        <p>Limited time premium offers</p>
+
+        <button>Shop Deals</button>
+
+    </div>
+
+</section>
+
+<!-- BRANDS -->
+
+<section class="brands">
+
+    <h1>Top Brands</h1>
+
+    <div class="brand-container">
+
+        <div class="brand-card">NIKE</div>
+        <div class="brand-card">APPLE</div>
+        <div class="brand-card">ADIDAS</div>
+        <div class="brand-card">SONY</div>
+        <div class="brand-card">PUMA</div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-box">
+
+            <h2>LUXESHOP</h2>
+
+            <p>
+                Premium ecommerce website using Django.
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <p>Home</p>
+            <p>Products</p>
+            <p>Cart</p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>Email: luxeshop@gmail.com</p>
+            <p>Phone: +91 9876543210</p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

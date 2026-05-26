@@ -1,0 +1,75 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cart</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        LUXE<span>SHOP</span>
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="/">Home</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/cart/">Cart</a></li>
+        <li><a href="/add-product/">Add Product</a></li>
+
+    </ul>
+
+</nav>
+
+<section class="cart-page">
+
+    <div class="cart-left">
+
+        <h1>Your Shopping Cart</h1>
+
+        <div class="cart-item">
+
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000">
+
+            <div class="cart-details">
+
+                <h2>iPhone 15</h2>
+
+                <p>₹89,999</p>
+
+                <button>Remove</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="cart-right">
+
+        <h2>Order Summary</h2>
+
+        <p>Total Products: 1</p>
+
+        <h3>Total: ₹89,999</h3>
+
+        <button>Checkout</button>
+
+    </div>
+
+</section>
+
+</body>
+</html>

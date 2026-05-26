@@ -1,0 +1,53 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Product</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        LUXE<span>SHOP</span>
+    </div>
+
+</nav>
+
+<section class="form-section">
+
+    <form method="POST" class="product-form">
+
+        {% csrf_token %}
+
+        <h1>Add Product</h1>
+
+        <input type="text"
+               name="name"
+               placeholder="Product Name">
+
+        <input type="number"
+               name="price"
+               placeholder="Product Price">
+
+        <textarea name="description"
+                  placeholder="Product Description"></textarea>
+
+        <button type="submit">Add Product</button>
+
+    </form>
+
+</section>
+
+</body>
+</html>
