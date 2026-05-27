@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: luxeshop
+    env: python
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn ecommerce_application.wsgi:application"
